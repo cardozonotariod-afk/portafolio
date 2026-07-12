@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+
+
+    <script src="./calculadora.js"></script>
+</head>
+
+<body>
+
+    <header class="bg-primary p-3 text-center text-light">
+        <h1>Mi primera calculadora</h1>
+    </header>
+
+    <div class="m-3">
+
+        <h1 class="text-primary"></h1>
+
+
+        <!-- llama al valor por id -->
+        <div class="row">
+            <div class="col-3">
+                <label class="form-label" for="n1">Ingrese el primer valor:</label>
+            </div>
+            <div class="col-9col-4">
+                <input class="form-control " type="number" id="n1">
+            </div>
+        </div>
+
+
+        <!-- llama al valor por clases -->
+        <div class="row">
+            <div class="col-3">
+                <label class="form-label" for="n2">Ingrese el segundo valor:</label>
+            </div>
+            <div class="col-9col-4">
+                <input class="form-control n2" type="number">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-3">
+                <label for="resultado">Resultado:</label>
+            </div>
+            <div class="col-9col-4">
+                <input class="form-control" type="number" id="result">
+            </div>
+        </div>
+
+        <div class="my-3">
+            <button class="btn btn-success item-align-center" onclick="sumar()">Sumar</button>
+
+            <button class="btn btn-danger item-align-center" onclick="restar()">Restar</button>
+
+            <button class="btn btn-primary item-align-center" onclick="multiplicar()">Multiplicar</button>
+
+            <button class="btn btn-warning item-align-center" onclick="dividir()">Dividir</button>
+        </div>
+    </div>
+
+    <footer class="bg-secondary text-center py-3 fixed-bottom">
+        <p>&copy Dahiana Cardozo - 2026</p>
+    </footer>
+
+</body>
+
+</html>
